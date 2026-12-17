@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "BookWarehouse": {
+      "commandName": "Project"
+    },
+    "Practice (5433)": {
+      "commandName": "Project",
+      "commandLineArgs": "--practice",
+      "environmentVariables": {
+        "BW_CONNECTION": "Host=127.0.0.1;Port=5433;Database=book_warehouse;Username=book_app;Timeout=2;Command Timeout=15"
+      }
+    }
+  }
+}

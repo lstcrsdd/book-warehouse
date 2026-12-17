@@ -1,0 +1,14 @@
+.vs/
+.idea/
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.log
+*.bak
+*.dump
+pgpass.conf
+.env
+appsettings.local.json
+.DS_Store
